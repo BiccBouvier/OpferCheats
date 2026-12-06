@@ -1,0 +1,42 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = project.version
+group = project.group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	// Der Anubis-Code wurde zurückübersetzt und benutzt die Fabric-Nummern-Namen (class_310 usw.).
+	// "layered" ohne weitere Ebenen = genau diese Namen auch beim Bauen.
+	mappings loom.layered {}
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Bibliotheken, die im fertigen Mod unter META-INF/jars eingebettet sind (siehe src/main/resources)
+	compileOnly files('libs/imgui-java-binding-1.90.0.jar', 'libs/imgui-java-lwjgl3-1.90.0.jar',
+			'libs/netty-handler-proxy-4.2.7.Final.jar', 'libs/netty-codec-socks-4.2.7.Final.jar')
+	// Windows-Funktionen (Rahmenloses Vollbild, Spotify); Minecraft bringt JNA zur Laufzeit selbst mit
+	compileOnly 'net.java.dev.jna:jna:5.17.0'
+	compileOnly 'net.java.dev.jna:jna-platform:5.17.0'
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = "UTF-8"
+	// Zurückübersetzter Code erzeugt viele Warnungen – nur Fehler zeigen
+	it.options.compilerArgs += ['-nowarn', '-Xmaxerrs', '1000']
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
