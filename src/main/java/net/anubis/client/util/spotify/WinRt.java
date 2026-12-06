@@ -235,7 +235,7 @@ final class WinRt {
 
    @Environment(EnvType.CLIENT)
    interface Combase extends StdCallLibrary {
-      WinRt.Combase INSTANCE = (WinRt.Combase)Native.load("combase", WinRt.Combase.class);
+      WinRt.Combase INSTANCE = (WinRt.Combase)(Object)Native.load("combase", WinRt.Combase.class);
 
       int RoInitialize(int var1);
 

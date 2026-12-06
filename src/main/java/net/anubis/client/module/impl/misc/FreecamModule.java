@@ -286,7 +286,7 @@ public final class FreecamModule extends ClientModule {
       player.field_3913.field_54155 = new class_10185(forward, back, left, right, jump, sneak, sprint);
       float sideways = (left ? 1.0F : 0.0F) - (right ? 1.0F : 0.0F);
       float ahead = (forward ? 1.0F : 0.0F) - (back ? 1.0F : 0.0F);
-      ((AccessorMovementClientInput)player.field_3913).anubis$setMoveVector(new class_241(sideways, ahead).method_35581());
+      ((AccessorMovementClientInput)(Object)player.field_3913).anubis$setMoveVector(new class_241(sideways, ahead).method_35581());
       player.method_5660(sneak);
    }
 

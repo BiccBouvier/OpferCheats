@@ -99,7 +99,7 @@ public final class AutoReplenishModule extends ClientModule {
                         return;
                      }
 
-                     if (this.isMovingFast(player) || ((AccessorLocalPlayer)player).anubis$lastSentInput().comp_3164()) {
+                     if (this.isMovingFast(player) || ((AccessorLocalPlayer)(Object)player).anubis$lastSentInput().comp_3164()) {
                         return;
                      }
 
@@ -150,7 +150,7 @@ public final class AutoReplenishModule extends ClientModule {
                         class_1735 source = this.findSourceSlot(screen.method_17577(), player);
                         if (source != null) {
                            int button = this.activeSlot == 9 ? 40 : this.activeSlot;
-                           ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+                           ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
                            mc.field_1761.method_2906(((class_1723)screen.method_17577()).field_7763, source.field_7874, button, class_1713.field_7791, player);
                         }
                      }
@@ -185,7 +185,7 @@ public final class AutoReplenishModule extends ClientModule {
                class_1735 source = this.findSourceSlot(menu, player);
                if (source != null && menu.method_34255().method_7960()) {
                   int button = this.activeSlot == 9 ? 40 : this.activeSlot;
-                  ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+                  ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
                   mc.field_1761.method_2906(menu.field_7763, source.field_7874, button, class_1713.field_7791, player);
                   this.delayTimer = this.delay.getInt();
                }

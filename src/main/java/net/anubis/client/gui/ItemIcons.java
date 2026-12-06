@@ -359,7 +359,7 @@ public final class ItemIcons {
          RenderSystem.setProjectionMatrix(projection.method_71092(side, side), class_10366.field_54954);
          class_11274 light = model.method_65608() ? class_11274.field_60027 : class_11274.field_60026;
          mc.field_1773.method_71114().method_71034(light);
-         RenderSystem.setShaderFog(((AccessorGameRenderer)mc.field_1773).anubis$getFogRenderer().method_71109(class_4596.field_60101));
+         RenderSystem.setShaderFog(((AccessorGameRenderer)(Object)mc.field_1773).anubis$getFogRenderer().method_71109(class_4596.field_60101));
          RenderSystem.enableScissorForRenderTypeDraws(x, glY, cell, cell);
          class_4587 pose = new class_4587();
          pose.method_46416(x + cell * 0.5F, y + cell * 0.5F, 0.0F);

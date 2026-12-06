@@ -61,7 +61,7 @@ final class FirstPersonArm {
          if (change != null && change.isEnabled()) {
             class_8685 swapped = change.skinFor(player.method_5628(), skin);
             if (swapped != skin) {
-               class_1007<class_742> byModel = ((AccessorSkinChangeEntityRenderDispatcher)dispatcher)
+               class_1007<class_742> byModel = ((AccessorSkinChangeEntityRenderDispatcher)(Object)dispatcher)
                   .anubis$skinChangePlayerRenderers()
                   .get(swapped.comp_1629());
                if (byModel != null) {
@@ -119,12 +119,12 @@ final class FirstPersonArm {
          && !stack.method_31574(class_1802.field_8547)
          && !stack.method_31574(class_1802.field_27070)) {
          class_310.method_1551().method_65386().method_65598(MODEL, stack, context, holder.method_73183(), holder, holder.method_5628() + context.ordinal());
-         AccessorHandItemRenderState state = (AccessorHandItemRenderState)MODEL;
+         AccessorHandItemRenderState state = (AccessorHandItemRenderState)(Object)MODEL;
          if (state.anubis$handLayerCount() <= 0) {
             return null;
          }
 
-         AccessorHandItemLayer layer = (AccessorHandItemLayer)state.anubis$handLayers()[0];
+         AccessorHandItemLayer layer = (AccessorHandItemLayer)(Object)state.anubis$handLayers()[0];
          class_804 transform = layer.anubis$handTransform();
          class_4665 display = new class_4665();
          if (transform != null) {

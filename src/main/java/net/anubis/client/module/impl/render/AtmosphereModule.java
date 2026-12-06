@@ -129,7 +129,7 @@ public final class AtmosphereModule extends ClientModule {
 
       this.rainBrightness = 1.0F - rain;
       AtmosphereModule.Theme colours = this.currentTheme();
-      int flashTicks = ((AccessorAtmosphereClientLevel)level).anubis$atmosphereSkyFlash();
+      int flashTicks = ((AccessorAtmosphereClientLevel)(Object)level).anubis$atmosphereSkyFlash();
       this.sky
          .update(
             state.field_63091,

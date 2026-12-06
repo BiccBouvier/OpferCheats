@@ -1253,8 +1253,8 @@ public final class HudRenderer {
          int guiW = window.method_4486();
          float bottom = 0.0F;
 
-         for (Object entry : ((AccessorHudToastManager)client.method_1566()).anubis$hudVisibleToasts()) {
-            AccessorHudToastInstance instance = (AccessorHudToastInstance)entry;
+         for (Object entry : ((AccessorHudToastManager)(Object)client.method_1566()).anubis$hudVisibleToasts()) {
+            AccessorHudToastInstance instance = (AccessorHudToastInstance)(Object)entry;
             class_368 toast = instance.anubis$hudToast();
             float shown = instance.anubis$hudVisibility() == class_369.field_2209 ? instance.anubis$hudVisiblePortion() : 1.0F;
             float left = toast.method_71809(guiW, shown) * gui;

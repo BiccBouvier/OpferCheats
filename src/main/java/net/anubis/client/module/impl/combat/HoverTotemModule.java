@@ -34,7 +34,7 @@ public final class HoverTotemModule extends ClientModule {
       if (player != null && mc.field_1761 != null && !player.method_56992()) {
          if (mc.field_1755 instanceof class_465<?> screen && AutoInvTotemModule.clickSafe(player) && !AutoInvTotemModule.busy()) {
             class_1703 menu = screen.method_17577();
-            class_1735 hovered = ((AccessorAbstractContainerScreen)screen).anubis$getHoveredSlot();
+            class_1735 hovered = ((AccessorAbstractContainerScreen)(Object)screen).anubis$getHoveredSlot();
             if (hovered != null && menu.method_34255().method_7960() && hovered.method_7677().method_31574(class_1802.field_8288)) {
                if (hovered.field_7871 != player.method_31548() || hovered.method_34266() != 40) {
                   int swapButton;

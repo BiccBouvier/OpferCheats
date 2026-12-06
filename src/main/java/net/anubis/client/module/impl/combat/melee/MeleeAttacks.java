@@ -82,7 +82,7 @@ public final class MeleeAttacks {
    }
 
    private static boolean rowing(class_746 player) {
-      class_10185 sent = ((AccessorLocalPlayer)player).anubis$lastSentInput();
+      class_10185 sent = ((AccessorLocalPlayer)(Object)player).anubis$lastSentInput();
       return player.method_5854() instanceof class_10255 && (sent.comp_3159() != sent.comp_3160() || sent.comp_3161() != sent.comp_3162());
    }
 
@@ -91,7 +91,7 @@ public final class MeleeAttacks {
    }
 
    public static boolean clickPending(class_304 key) {
-      return ((AccessorTriggerbotKeyMapping)key).anubis$triggerbotClickCount() > 0;
+      return ((AccessorTriggerbotKeyMapping)(Object)key).anubis$triggerbotClickCount() > 0;
    }
 
    public static boolean rightClickComing(class_310 mc) {
@@ -113,7 +113,7 @@ public final class MeleeAttacks {
       }
 
       mc.field_1771 = Math.max(mc.field_1771, 1);
-      AccessorCombatMinecraft access = (AccessorCombatMinecraft)mc;
+      AccessorCombatMinecraft access = (AccessorCombatMinecraft)(Object)mc;
       access.anubis$setRightClickDelay(Math.max(access.anubis$rightClickDelay(), 2));
    }
 
@@ -163,7 +163,7 @@ public final class MeleeAttacks {
       }
 
       if (handsFree(mc, player) && !player.method_7325()) {
-         if (player.method_5624() != ((AccessorLocalPlayer)player).anubis$wasSprinting()) {
+         if (player.method_5624() != ((AccessorLocalPlayer)(Object)player).anubis$wasSprinting()) {
             return false;
          }
 
@@ -210,7 +210,7 @@ public final class MeleeAttacks {
       }
 
       if (handsFree(mc, player) && !player.method_7325()) {
-         if (player.method_5624() != ((AccessorLocalPlayer)player).anubis$wasSprinting()) {
+         if (player.method_5624() != ((AccessorLocalPlayer)(Object)player).anubis$wasSprinting()) {
             return false;
          }
 

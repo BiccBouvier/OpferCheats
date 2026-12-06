@@ -155,7 +155,7 @@ public final class BlockOverlayModule extends ClientModule {
       if (!(mc.field_1765 instanceof class_3965 hit && hit.method_17783() == class_240.field_1332 && !hit.method_17781())) {
          return null;
       } else {
-         if (!((AccessorGameRenderer)mc.field_1773).anubis$shouldRenderBlockOutline()) {
+         if (!((AccessorGameRenderer)(Object)mc.field_1773).anubis$shouldRenderBlockOutline()) {
             return null;
          }
 
@@ -243,7 +243,7 @@ public final class BlockOverlayModule extends ClientModule {
       float want = 0.0F;
       class_636 gameMode = mc.field_1761;
       if (targeted && this.miningProgress.get() && gameMode != null && gameMode.method_2923()) {
-         AccessorBlockOverlayMultiPlayerGameMode mining = (AccessorBlockOverlayMultiPlayerGameMode)gameMode;
+         AccessorBlockOverlayMultiPlayerGameMode mining = (AccessorBlockOverlayMultiPlayerGameMode)(Object)gameMode;
          class_2338 breaking = mining.anubis$blockOverlayDestroyPos();
          if (breaking != null && (breaking.equals(this.pos) || breaking.equals(this.partner))) {
             want = class_3532.method_15363(mining.anubis$blockOverlayDestroyProgress(), 0.0F, 1.0F);

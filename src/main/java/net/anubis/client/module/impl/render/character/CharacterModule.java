@@ -146,7 +146,7 @@ public final class CharacterModule extends ClientModule {
    public static void extract(class_1297 entity, class_10055 state) {
       CharacterModule module = active;
       WornCharacter worn = module == null ? null : module.resolve(state);
-      CharacterHolder holder = (CharacterHolder)state;
+      CharacterHolder holder = (CharacterHolder)(Object)state;
       holder.anubis$setCharacter(worn);
       if (worn != null) {
          class_1297 vehicle = entity.method_5854();

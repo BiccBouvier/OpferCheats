@@ -27,7 +27,7 @@ public abstract class MixinMovementCorrectionKeyboardInput {
          class_10185 corrected = InputControl.shape(player, ServerRotation.correctInput(keys));
          if (corrected != keys) {
             input.field_54155 = corrected;
-            ((AccessorMovementClientInput)input)
+            ((AccessorMovementClientInput)(Object)input)
                .anubis$setMoveVector(
                   new class_241(impulse(corrected.comp_3161(), corrected.comp_3162()), impulse(corrected.comp_3159(), corrected.comp_3160())).method_35581()
                );

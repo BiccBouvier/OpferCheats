@@ -123,7 +123,7 @@ public final class ElytraFlyInventory {
             }
 
             player.method_31548().method_61496(slot);
-            ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+            ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
             return true;
          } else {
             return false;

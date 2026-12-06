@@ -250,7 +250,7 @@ public final class FlyModule extends ClientModule {
 
    private void antiKickPacket(class_746 player, class_2828 packet, double currentY) {
       if (this.delayLeft <= 0 && this.lastPacketY != Double.MAX_VALUE && shouldFlyDown(currentY, this.lastPacketY) && isOnAir(player)) {
-         ((AccessorServerboundMovePlayerPacket)packet).anubis$setY(this.lastPacketY - 0.0313);
+         ((AccessorServerboundMovePlayerPacket)(Object)packet).anubis$setY(this.lastPacketY - 0.0313);
       } else {
          this.lastPacketY = currentY;
       }
@@ -277,7 +277,7 @@ public final class FlyModule extends ClientModule {
    }
 
    private static void forcePositionPacket(class_746 player) {
-      ((AccessorLocalPlayer)player).anubis$setPositionReminder(20);
+      ((AccessorLocalPlayer)(Object)player).anubis$setPositionReminder(20);
    }
 
    private static boolean isOnAir(class_746 player) {

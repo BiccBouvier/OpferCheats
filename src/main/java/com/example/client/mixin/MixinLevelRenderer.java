@@ -77,7 +77,7 @@ public abstract class MixinLevelRenderer {
    private static GpuBufferSlice anubis$onTopFog(GpuBufferSlice fog, class_4184 camera) {
       return camera.method_19334() == class_5636.field_27888
          ? fog
-         : ((AccessorGameRenderer)class_310.method_1551().field_1773).anubis$getFogRenderer().method_71109(class_4596.field_60101);
+         : ((AccessorGameRenderer)(Object)class_310.method_1551().field_1773).anubis$getFogRenderer().method_71109(class_4596.field_60101);
    }
 
    @Inject(method = "method_22710", at = @At("TAIL"))

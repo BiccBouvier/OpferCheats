@@ -366,9 +366,9 @@ public final class ElytraFlyModule extends ClientModule {
                class_2338 below = player.method_24515().method_10074();
                class_2680 underState = mc.field_1687.method_8320(below);
                class_2680 under2State = mc.field_1687.method_8320(below.method_10074());
-               boolean underCollidable = ((AccessorElytraFlyBlockBehaviour)underState.method_26204()).anubis$elytraFlyHasCollision()
+               boolean underCollidable = ((AccessorElytraFlyBlockBehaviour)(Object)underState.method_26204()).anubis$elytraFlyHasCollision()
                   || !underState.method_26227().method_15769();
-               boolean under2Collidable = ((AccessorElytraFlyBlockBehaviour)under2State.method_26204()).anubis$elytraFlyHasCollision()
+               boolean under2Collidable = ((AccessorElytraFlyBlockBehaviour)(Object)under2State.method_26204()).anubis$elytraFlyHasCollision()
                   || !under2State.method_26227().method_15769();
                if (!underCollidable && under2Collidable) {
                   setMovement(player, aliased, event, event.x, -0.1F, event.z);

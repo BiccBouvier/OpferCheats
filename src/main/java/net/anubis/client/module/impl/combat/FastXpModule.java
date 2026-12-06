@@ -32,7 +32,7 @@ public final class FastXpModule extends ClientModule {
       class_746 player = mc.field_1724;
       if (player != null && mc.field_1755 == null && mc.field_1690.field_1904.method_1434()) {
          if (!player.method_6115() && holdsXp(player)) {
-            AccessorCombatMinecraft access = (AccessorCombatMinecraft)mc;
+            AccessorCombatMinecraft access = (AccessorCombatMinecraft)(Object)mc;
             int wait = access.anubis$rightClickDelay();
             if (!ServerRotation.pending() && !MeleeAttacks.actedThisTick(player)) {
                if (wait > this.delay.getInt() + 1) {

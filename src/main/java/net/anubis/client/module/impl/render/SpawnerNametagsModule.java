@@ -63,7 +63,7 @@ public final class SpawnerNametagsModule extends ClientModule implements HudOver
    }
 
    public static String mobName(class_2636 spawner) {
-      class_1952 data = ((AccessorSpawnerNametagsBaseSpawner)spawner.method_11390()).anubis$spawnerNametagsNextSpawnData();
+      class_1952 data = ((AccessorSpawnerNametagsBaseSpawner)(Object)spawner.method_11390()).anubis$spawnerNametagsNextSpawnData();
       if (data == null) {
          return null;
       }
@@ -73,7 +73,7 @@ public final class SpawnerNametagsModule extends ClientModule implements HudOver
    }
 
    public static int activationRange(class_2636 spawner) {
-      return ((AccessorSpawnerNametagsBaseSpawner)spawner.method_11390()).anubis$spawnerNametagsRequiredPlayerRange();
+      return ((AccessorSpawnerNametagsBaseSpawner)(Object)spawner.method_11390()).anubis$spawnerNametagsRequiredPlayerRange();
    }
 
    @Override

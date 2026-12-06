@@ -153,7 +153,7 @@ public final class AutoTotemModule extends ClientModule {
          int hotbar = findHotbarTotem(inventory);
          if (hotbar != -1) {
             this.swapOffhand(mc, player, hotbar);
-         } else if (stored != -1 && !settled && this.tick >= this.idleUntil && !((AccessorLocalPlayer)player).anubis$lastSentInput().comp_3164()) {
+         } else if (stored != -1 && !settled && this.tick >= this.idleUntil && !((AccessorLocalPlayer)(Object)player).anubis$lastSentInput().comp_3164()) {
             InputControl.idle();
             this.settling = true;
          } else if (settled) {
@@ -179,7 +179,7 @@ public final class AutoTotemModule extends ClientModule {
       class_1661 inventory = player.method_31548();
       int previous = inventory.method_67532();
       inventory.method_61496(slot);
-      ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+      ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
       connection.method_52787(new class_2846(class_2847.field_12969, class_2338.field_10980, class_2350.field_11033));
       this.confirmDeadline = this.tick + confirmWindow(connection, player);
       if (slot != previous) {
@@ -204,7 +204,7 @@ public final class AutoTotemModule extends ClientModule {
    private static void click(class_310 mc, class_746 player, int inventorySlot, int button) {
       class_1703 menu = player.field_7512;
       if (menu.method_34255().method_7960()) {
-         ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+         ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
          menu.method_37418(player.method_31548(), inventorySlot)
             .ifPresent(slot -> mc.field_1761.method_2906(menu.field_7763, slot, button, class_1713.field_7791, player));
       }

@@ -32,7 +32,7 @@ public final class FoglessLines {
    public static double pixelScale(float partialTick) {
       class_310 mc = class_310.method_1551();
       class_4184 camera = mc.field_1773.method_19418();
-      float fov = ((AccessorGameRenderer)mc.field_1773).anubis$getFov(camera, partialTick, true);
+      float fov = ((AccessorGameRenderer)(Object)mc.field_1773).anubis$getFov(camera, partialTick, true);
       return 2.0 * Math.tan(Math.toRadians(fov) * 0.5) / Math.max(1, mc.method_22683().method_4506());
    }
 

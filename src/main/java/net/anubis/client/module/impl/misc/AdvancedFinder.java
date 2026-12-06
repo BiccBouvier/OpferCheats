@@ -419,7 +419,7 @@ final class AdvancedFinder {
    }
 
    private static void sendAction(class_746 player, class_638 world, class_2847 action, class_2338 pos) {
-      class_7202 handler = ((AccessorNetheriteClientLevel)world).anubis$blockStatePredictionHandler();
+      class_7202 handler = ((AccessorNetheriteClientLevel)(Object)world).anubis$blockStatePredictionHandler();
       class_7202 sequence = handler.method_41937();
 
       try {

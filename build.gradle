@@ -29,6 +29,19 @@ dependencies {
 	compileOnly 'net.java.dev.jna:jna-platform:5.17.0'
 }
 
+// Liegt das Projekt im alten OpferClient-Repo, bleiben dessen Dateien beim Entpacken liegen.
+// Die gehören nicht zu diesem Client und werden hier ausgeschlossen.
+sourceSets {
+	main {
+		java {
+			exclude 'com/opferchat/**'
+		}
+		resources {
+			exclude 'assets/opferclient/**', 'opferclient.mixins.json', 'opferclient.risky.mixins.json'
+		}
+	}
+}
+
 tasks.withType(JavaCompile).configureEach {
 	it.options.release = 21
 	it.options.encoding = "UTF-8"

@@ -139,12 +139,12 @@ final class CooldownTray {
 
    private void collect(class_310 mc, class_746 player) {
       class_1796 cooldowns = player.method_7357();
-      AccessorHudItemCooldowns access = (AccessorHudItemCooldowns)cooldowns;
+      AccessorHudItemCooldowns access = (AccessorHudItemCooldowns)(Object)cooldowns;
       int tick = access.anubis$hudTickCount();
       float partial = mc.method_61966().method_60637(true);
 
       for (Entry<class_2960, ?> entry : access.anubis$hudCooldowns().entrySet()) {
-         AccessorHudCooldownInstance span = (AccessorHudCooldownInstance)entry.getValue();
+         AccessorHudCooldownInstance span = (AccessorHudCooldownInstance)(Object)entry.getValue();
          int start = span.anubis$hudStartTime();
          int end = span.anubis$hudEndTime();
          float left = end - (tick + partial);

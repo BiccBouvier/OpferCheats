@@ -147,7 +147,7 @@ public final class ElytraSwapModule extends ClientModule {
       } else if (player.method_6115()) {
          return "you kept using an item";
       } else {
-         return ((AccessorLocalPlayer)player).anubis$lastSentInput().comp_3164() ? "you kept sneaking" : null;
+         return ((AccessorLocalPlayer)(Object)player).anubis$lastSentInput().comp_3164() ? "you kept sneaking" : null;
       }
    }
 
@@ -259,7 +259,7 @@ public final class ElytraSwapModule extends ClientModule {
 
    private static boolean equip(class_310 mc, class_746 player, int index) {
       class_1792 item = player.method_31548().method_5438(index).method_7909();
-      ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+      ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
       if (!class_1661.method_7380(index) && index != 40) {
          ElytraFlyInventory.moveToChest(index);
       } else {

@@ -210,9 +210,9 @@ public final class JesusModule extends ClientModule {
                         int over = overLiquid(player);
                         boolean shouldWork = (over & 1) != 0 && this.waterShouldBeSolid(player) || (over & 2) != 0 && this.lavaShouldBeSolid(player);
                         if (!player.method_5799() && !player.method_5771() && !(player.field_6017 > 3.0) && shouldWork) {
-                           ((AccessorJesusServerboundMovePlayerPacket)packet).anubis$jesusSetOnGround(false);
+                           ((AccessorJesusServerboundMovePlayerPacket)(Object)packet).anubis$jesusSetOnGround(false);
                            if (player.method_24828() && packet.method_36171()) {
-                              ((AccessorServerboundMovePlayerPacket)packet).anubis$setY(packet.method_12268(0.0) - (0.02 + 1.0E-4 * this.swimmingTicks));
+                              ((AccessorServerboundMovePlayerPacket)(Object)packet).anubis$setY(packet.method_12268(0.0) - (0.02 + 1.0E-4 * this.swimmingTicks));
                            }
                         }
                      }

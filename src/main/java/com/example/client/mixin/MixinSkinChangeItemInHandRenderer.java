@@ -54,7 +54,7 @@ public abstract class MixinSkinChangeItemInHandRenderer {
          class_8685 skin = mod.skinFor(player.method_5628(), own);
          if (skin != own) {
             texture = skin.comp_1626().comp_3627();
-            class_1007<class_742> byModel = ((AccessorSkinChangeEntityRenderDispatcher)this.field_4046)
+            class_1007<class_742> byModel = ((AccessorSkinChangeEntityRenderDispatcher)(Object)this.field_4046)
                .anubis$skinChangePlayerRenderers()
                .get(skin.comp_1629());
             if (byModel != null) {

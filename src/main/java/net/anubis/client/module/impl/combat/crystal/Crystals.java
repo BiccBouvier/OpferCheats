@@ -241,7 +241,7 @@ public final class Crystals {
       if (player != null && mc.field_1761 != null && target != null && !target.method_31481() && !player.method_7325()) {
          if (!MeleeAttacks.actedThisTick(player)
             && MeleeAttacks.handsFree(mc, player)
-            && player.method_5624() == ((AccessorLocalPlayer)player).anubis$wasSprinting()) {
+            && player.method_5624() == ((AccessorLocalPlayer)(Object)player).anubis$wasSprinting()) {
             mc.field_1761.method_2918(player, target);
             player.method_6104(class_1268.field_5808);
             return true;

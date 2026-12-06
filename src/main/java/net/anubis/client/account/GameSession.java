@@ -47,7 +47,7 @@ public final class GameSession {
 
    void apply(GameSession.Prepared prepared) {
       class_310 mc = class_310.method_1551();
-      AccessorAccountsMinecraft game = (AccessorAccountsMinecraft)mc;
+      AccessorAccountsMinecraft game = (AccessorAccountsMinecraft)(Object)mc;
       game.anubis$setUser(prepared.user());
       game.anubis$setUserApiService(prepared.api());
       game.anubis$setUserPropertiesFuture(CompletableFuture.completedFuture(prepared.properties()));

@@ -110,7 +110,7 @@ public final class AutoInvTotemModule extends ClientModule {
    }
 
    public static boolean clickSafe(class_746 player) {
-      AccessorLocalPlayer sent = (AccessorLocalPlayer)player;
+      AccessorLocalPlayer sent = (AccessorLocalPlayer)(Object)player;
       class_10185 input = sent.anubis$lastSentInput();
       return !sent.anubis$wasSprinting()
          && !input.comp_3159()
@@ -334,7 +334,7 @@ public final class AutoInvTotemModule extends ClientModule {
          class_1661 inventory = player.method_31548();
          if (inventory.method_67532() == this.totemSlot && player.method_6047().method_31574(class_1802.field_8288)) {
             class_634 connection = mc.method_1562();
-            ((AccessorElytraFlyMultiPlayerGameMode)mc.field_1761).anubis$elytraFlySyncSelected();
+            ((AccessorElytraFlyMultiPlayerGameMode)(Object)mc.field_1761).anubis$elytraFlySyncSelected();
 
             while (mc.field_1690.field_1831.method_1436()) {
             }

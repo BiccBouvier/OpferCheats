@@ -66,7 +66,7 @@ public final class HandModelModule extends ClientModule {
    }
 
    public static void shoulder(class_4587 pose, boolean right, class_1007<?> renderer) {
-      FirstPersonArm.shoulder(pose, right, ((AccessorHandPlayerModel)renderer.method_4038()).anubis$handSlim());
+      FirstPersonArm.shoulder(pose, right, ((AccessorHandPlayerModel)(Object)renderer.method_4038()).anubis$handSlim());
    }
 
    public static void renderArm(class_4587 pose, class_1309 holder, class_1799 stack, class_811 context, class_11659 collector, int light, boolean mainHand) {

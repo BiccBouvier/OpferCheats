@@ -61,14 +61,14 @@ public final class LoadingScreens {
          float progress;
          String status;
          if (mc.method_18506() instanceof class_425 overlay) {
-            AccessorLoadingOverlay state = (AccessorLoadingOverlay)overlay;
+            AccessorLoadingOverlay state = (AccessorLoadingOverlay)(Object)overlay;
             alpha = reloadAlpha(state);
             progress = state.anubis$getProgress();
             status = "Loading";
          } else {
             class_437 screen = mc.field_1755;
             if (screen instanceof class_3928 loading) {
-               progress = ((AccessorLevelLoadingScreen)loading).anubis$getProgress();
+               progress = ((AccessorLevelLoadingScreen)(Object)loading).anubis$getProgress();
                status = "Entering world";
             } else {
                if (!(screen instanceof class_424) && !(screen instanceof class_435)) {

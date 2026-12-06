@@ -34,7 +34,7 @@ public final class MultiplayerOverlay {
    public MultiplayerOverlay(class_500 screen) {
       this.screen = screen;
       class_310 mc = class_310.method_1551();
-      this.panel = new ConnectionsPanel(() -> mc.method_63588(((AccessorMenusJoinMultiplayerScreen)screen)::anubis$refreshServerList));
+      this.panel = new ConnectionsPanel(() -> mc.method_63588(((AccessorMenusJoinMultiplayerScreen)(Object)screen)::anubis$refreshServerList));
    }
 
    public void show() {

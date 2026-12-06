@@ -80,7 +80,7 @@ final class BlockIcons {
    static void draw(ImDrawList dl, class_2248 block, float x, float y, float size) {
       int px = Math.round(size);
       BlockIcons.Sheet sheet = sheet(px);
-      BlockIcons.Icon icon = (BlockIcons.Icon)sheet.icons.get(block);
+      BlockIcons.Icon icon = (BlockIcons.Icon)(Object)sheet.icons.get(block);
       if (icon == null) {
          icon = resolve(sheet, block);
          if (icon == null) {
