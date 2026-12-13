@@ -40,10 +40,11 @@ jobs:
             echo "Keine ZIP gefunden – baue den aktuellen Stand."
           fi
 
+      # Fabric Loom 1.19 braucht zum Bauen Java 25 (die Mod selbst läuft weiter mit Java 21)
       - name: JDK einrichten
         uses: actions/setup-java@v5
         with:
-          java-version: '21'
+          java-version: '25'
           distribution: 'microsoft'
 
       - name: Gradle einrichten
