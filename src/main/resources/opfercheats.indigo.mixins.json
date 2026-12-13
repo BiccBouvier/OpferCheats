@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "net.opfercheats.core.mixin.indigo",
+  "plugin": "net.opfercheats.core.mixin.indigo.OpferIndigoMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinAbstractTerrainRenderContext"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

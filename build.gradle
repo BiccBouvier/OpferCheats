@@ -15,7 +15,7 @@ repositories {
 
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
-	// Der Anubis-Code wurde zurückübersetzt und benutzt die Fabric-Nummern-Namen (class_310 usw.).
+	// Der Opfercheats-Code wurde zurückübersetzt und benutzt die Fabric-Nummern-Namen (class_310 usw.).
 	// "layered" ohne weitere Ebenen = genau diese Namen auch beim Bauen.
 	mappings loom.layered {}
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
